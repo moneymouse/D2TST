@@ -1,0 +1,12 @@
+﻿experiment,cities,protocol,seeds,implementation_scope,notes
+fusion_concat,SH;ZZ,current,0;1;2;3;4,supported,Same raw event fields; news CLS plus category and numeric encodings
+fusion_late,SH;ZZ,current,0;1;2;3;4,supported,Independent branch projections with learned mixture
+template_paraphrase,SH;ZZ,current,0;1;2;3;4,supported,Current frozen encoder; same fields with paraphrased template
+template_keyvalue,SH;ZZ,current,0;1;2;3;4,supported,Current frozen encoder; same fields with key-value template
+baseline,SH;ZZ,current,0;1;2;3;4,supported,"Current SH TEE architecture, applied to both city node sets; city source splits preserved"
+gat,SH;ZZ,current,0;1;2;3;4,supported,Replace predefined GCNs only; preserve weighted edge support
+graph_lstm,SH;ZZ,current,0;1;2;3;4,supported,Graph-conditioned LSTM with explicit cell memory
+chronological_baseline_and_concat,SH;ZZ,chronological,0;1;2;3;4,supported_optional,Additional target-date-disjoint evaluation; no change to original launchers
+graph_and_gate_diagnostics,SH;ZZ,per_run,per_run,supported,Real model graph node scores and gate observations in CSV
+ratio_threshold_label_distribution,SH;ZZ,per_run,per_run,diagnostic_only,Real demand/supply label distribution; not downstream prediction under new threshold
+trend_threshold_downstream_training,SH;ZZ,,,not_configured,Active TEE entry has frozen pretrained encoder and no trend-word task fine-tuning stage; no fabricated downstream threshold results

@@ -1,0 +1,13 @@
+# Forecasting and review experiments (Python 3.9)
+torch==2.0.1
+transformers==4.44.2
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.13.1
+matplotlib==3.8.4
+sentencepiece==0.2.0
+protobuf==4.25.5
+tqdm>=4.62.3,<5
+# News collection scripts
+requests>=2.25,<3
+lxml>=4.6,<7
